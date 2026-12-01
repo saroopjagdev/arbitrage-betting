@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "queued_at": "2026-12-01T06:12:16.382184+00:00",
+    "profit": 0.05079908675799083,
+    "embed": {
+      "title": "\ud83e\udd4a Arbitrage: Tyson Fury vs Anthony Joshua",
+      "description": "**5.00% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Tyson Fury",
+          "value": "**0.6005 Units** @ 1.75\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Bet on Anthony Joshua",
+          "value": "**0.3995 Units** @ 2.63\nBookie: [LiveScore Bet](https://www.livescorebet.com/uk/sports/boxing/boxing/tyson-fury-anthony-joshua/SBTE_2_1029253975)",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  }
+]
