@@ -1,1 +1,79 @@
-[]
+[
+  {
+    "queued_at": "2026-12-03T00:52:12.421740+00:00",
+    "profit": 0.06638580931263838,
+    "embed": {
+      "title": "\ud83c\udfc0 Arbitrage: Detroit Pistons vs Memphis Grizzlies",
+      "description": "**5.64% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Detroit Pistons",
+          "value": "**0.6164 Units** @ 1.73\nBookie: [Sky Bet](https://skybet.com/basketball/nba/memphis-grizzlies-detroit-pistons/e-36381661)",
+          "inline": true
+        },
+        {
+          "name": "Bet on Memphis Grizzlies",
+          "value": "**0.3836 Units** @ 2.78\nBookie: Betfair",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  },
+  {
+    "queued_at": "2026-12-03T00:52:12.978100+00:00",
+    "profit": 0.09554655870445328,
+    "embed": {
+      "title": "\ud83c\udfc0 Arbitrage: Philadelphia 76ers vs Denver Nuggets",
+      "description": "**8.90% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Philadelphia 76ers",
+          "value": "**0.6680 Units** @ 1.64\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Bet on Denver Nuggets",
+          "value": "**0.3320 Units** @ 3.3\nBookie: [888sport](https://www.888sport.com/basketball/united-states/nba/denver-nuggets-philadelphia-76ers-e-8667874/)",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  },
+  {
+    "queued_at": "2026-12-03T00:56:02.457060+00:00",
+    "profit": 0.03590697674418619,
+    "embed": {
+      "title": "\ud83e\udd4a Arbitrage: Tyson Fury vs Anthony Joshua",
+      "description": "**2.40% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Tyson Fury",
+          "value": "**0.5953 Units** @ 1.74\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Bet on Anthony Joshua",
+          "value": "**0.4047 Units** @ 2.56\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Risk Analysis",
+          "value": "[CAUTION] Rounding significantly reduces profit (Theoretical: 3.59%)",
+          "inline": false
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  }
+]
