@@ -1,1 +1,103 @@
-[]
+[
+  {
+    "queued_at": "2026-12-04T21:44:24.068525+00:00",
+    "profit": 1.2992534891269067,
+    "embed": {
+      "title": "\u26bd 3-Way Arbitrage: Alav\u00e9s vs Espanyol",
+      "description": "**124.00% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Alav\u00e9s",
+          "value": "**0.0821 Units** @ 28.0\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Bet on Draw",
+          "value": "**0.4998 Units** @ 4.6\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Bet on Espanyol",
+          "value": "**0.4180 Units** @ 5.5\nBookie: [Sky Bet](https://skybet.com/football/spanish-la-liga/alaves-v-espanyol/e-36352766)",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  },
+  {
+    "queued_at": "2026-12-04T21:46:14.033088+00:00",
+    "profit": 0.125,
+    "embed": {
+      "title": "\ud83e\udd4a Arbitrage: Francesca Hennessy vs Johanna Wonyou",
+      "description": "**12.28% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Francesca Hennessy",
+          "value": "**0.6250 Units** @ 1.8\nBookie: [Paddy Power](https://www.paddypower.com/boxing/boxing-matches/francesca-hennessy-v-johanna-wonyou-36279986)",
+          "inline": true
+        },
+        {
+          "name": "Bet on Johanna Wonyou",
+          "value": "**0.3750 Units** @ 3.0\nBookie: [Betway](https://betway.com/en/sports/evt/17559777)",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  },
+  {
+    "queued_at": "2026-12-04T21:46:14.487843+00:00",
+    "profit": 0.04761904761904767,
+    "embed": {
+      "title": "\ud83e\udd4a Arbitrage: Adam Azim vs Gabriel Gollaz Valenzuela",
+      "description": "**4.50% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Adam Azim",
+          "value": "**0.9524 Units** @ 1.1\nBookie: [Betway](https://betway.com/en/sports/evt/17559778)",
+          "inline": true
+        },
+        {
+          "name": "Bet on Gabriel Gollaz Valenzuela",
+          "value": "**0.0476 Units** @ 22.0\nBookie: Betfair",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  },
+  {
+    "queued_at": "2026-12-04T21:46:15.648479+00:00",
+    "profit": 0.03944315545243615,
+    "embed": {
+      "title": "\ud83e\udd4a Arbitrage: Tyson Fury vs Anthony Joshua",
+      "description": "**3.25% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Tyson Fury",
+          "value": "**0.5940 Units** @ 1.75\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Bet on Anthony Joshua",
+          "value": "**0.4060 Units** @ 2.56\nBookie: Betfair",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  }
+]
