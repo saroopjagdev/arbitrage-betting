@@ -1,1 +1,132 @@
-[]
+[
+  {
+    "queued_at": "2026-12-09T17:53:47.682592+00:00",
+    "profit": 0.2694568121104184,
+    "embed": {
+      "title": "\u26bd 3-Way Arbitrage: \u0160K Slovan Bratislava vs Shakhtar Donetsk",
+      "description": "**26.36% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on \u0160K Slovan Bratislava",
+          "value": "**0.0577 Units** @ 22.0\nBookie: [Matchbook](https://www.matchbook.com/events/soccer/europe/uefa-champions-league/34968798255400023/)",
+          "inline": true
+        },
+        {
+          "name": "Bet on Draw",
+          "value": "**0.1587 Units** @ 8.0\nBookie: [Matchbook](https://www.matchbook.com/events/soccer/europe/uefa-champions-league/34968798255400023/)",
+          "inline": true
+        },
+        {
+          "name": "Bet on Shakhtar Donetsk",
+          "value": "**0.7836 Units** @ 1.62\nBookie: [Betfred (UK)](https://www.betfred.com/sports/football/event/37761069)",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  },
+  {
+    "queued_at": "2026-12-09T17:56:49.360280+00:00",
+    "profit": 0.04512585812356984,
+    "embed": {
+      "title": "\ud83e\udd4a Arbitrage: Tyson Fury vs Anthony Joshua",
+      "description": "**3.80% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Tyson Fury",
+          "value": "**0.6041 Units** @ 1.73\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Bet on Anthony Joshua",
+          "value": "**0.3959 Units** @ 2.64\nBookie: Betfair",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  },
+  {
+    "queued_at": "2026-12-09T17:56:49.947764+00:00",
+    "profit": 0.04081632653061229,
+    "embed": {
+      "title": "\ud83e\udd4a Arbitrage: Joshua Padley vs Moussa Gholam",
+      "description": "**3.50% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Joshua Padley",
+          "value": "**0.3061 Units** @ 3.4\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Bet on Moussa Gholam",
+          "value": "**0.6939 Units** @ 1.5\nBookie: [Betway](https://betway.com/en/sports/evt/17528821)",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  },
+  {
+    "queued_at": "2026-12-09T17:56:50.828465+00:00",
+    "profit": 0.050000000000000044,
+    "embed": {
+      "title": "\ud83e\udd4a Arbitrage: Erislandy Lara vs Tim Tszyu",
+      "description": "**5.00% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Erislandy Lara",
+          "value": "**0.5000 Units** @ 2.1\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Bet on Tim Tszyu",
+          "value": "**0.5000 Units** @ 2.1\nBookie: [Coral](https://sports.coral.co.uk/event/boxing/boxing/upcoming-fights/erislandy-lara-v-tim-tszyu/48016892/main-markets)",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  },
+  {
+    "queued_at": "2026-12-09T17:56:51.290048+00:00",
+    "profit": 0.03966244725738388,
+    "embed": {
+      "title": "\ud83e\udd4a Arbitrage: Chantelle Cameron vs Mikaela Mayer",
+      "description": "**2.40% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Chantelle Cameron",
+          "value": "**0.6751 Units** @ 1.54\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Bet on Mikaela Mayer",
+          "value": "**0.3249 Units** @ 3.2\nBookie: [LiveScore Bet](https://www.livescorebet.com/uk/sports/boxing/boxing/chantelle-cameron-mikaela-mayer/SBTE_2_1030056417)",
+          "inline": true
+        },
+        {
+          "name": "Risk Analysis",
+          "value": "[CAUTION] Rounding significantly reduces profit (Theoretical: 3.97%)",
+          "inline": false
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  }
+]
