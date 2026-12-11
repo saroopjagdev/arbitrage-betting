@@ -1,1 +1,175 @@
-[]
+[
+  {
+    "queued_at": "2026-12-11T00:32:27.256832+00:00",
+    "profit": 0.06363636363636371,
+    "embed": {
+      "title": "\ud83c\udfc0 Arbitrage: Charlotte Hornets vs New York Knicks",
+      "description": "**6.20% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Charlotte Hornets",
+          "value": "**0.4091 Units** @ 2.6\nBookie: [William Hill](https://sports.williamhill.com/betting/en-gb/basketball/OB_EV42132206/new-york-knicks-charlotte-hornets)",
+          "inline": true
+        },
+        {
+          "name": "Bet on New York Knicks",
+          "value": "**0.5909 Units** @ 1.8\nBookie: [Paddy Power](https://www.paddypower.com/basketball/nba/new-york-knicks-@-charlotte-hornets-36402264)",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  },
+  {
+    "queued_at": "2026-12-11T00:32:27.586480+00:00",
+    "profit": 0.08387096774193559,
+    "embed": {
+      "title": "\ud83c\udfc0 Arbitrage: Philadelphia 76ers vs Detroit Pistons",
+      "description": "**7.52% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Philadelphia 76ers",
+          "value": "**0.5161 Units** @ 2.1\nBookie: [Paddy Power](https://www.paddypower.com/basketball/nba/detroit-pistons-@-philadelphia-76ers-36415302)",
+          "inline": true
+        },
+        {
+          "name": "Bet on Detroit Pistons",
+          "value": "**0.4839 Units** @ 2.24\nBookie: Betfair",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  },
+  {
+    "queued_at": "2026-12-11T00:32:27.845211+00:00",
+    "profit": 0.03846153846153855,
+    "embed": {
+      "title": "\ud83c\udfc0 Arbitrage: Washington Wizards vs Indiana Pacers",
+      "description": "**3.50% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Washington Wizards",
+          "value": "**0.2308 Units** @ 4.5\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Bet on Indiana Pacers",
+          "value": "**0.7692 Units** @ 1.35\nBookie: [Matchbook](https://www.matchbook.com/events/basketball/united-states-of-america/nba/35084101267900002/)",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  },
+  {
+    "queued_at": "2026-12-11T00:32:28.247715+00:00",
+    "profit": 0.0343283582089553,
+    "embed": {
+      "title": "\ud83c\udfc0 Arbitrage: Orlando Magic vs Chicago Bulls",
+      "description": "**3.18% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Orlando Magic",
+          "value": "**0.6716 Units** @ 1.54\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Bet on Chicago Bulls",
+          "value": "**0.3284 Units** @ 3.15\nBookie: [Bet Victor](https://www.betvictor.com/en-gb/sports/227/meetings/367476010/events/2843312999)",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  },
+  {
+    "queued_at": "2026-12-11T00:37:04.067739+00:00",
+    "profit": 0.04559633027522936,
+    "embed": {
+      "title": "\ud83e\udd4a Arbitrage: Tyson Fury vs Anthony Joshua",
+      "description": "**4.40% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Tyson Fury",
+          "value": "**0.6009 Units** @ 1.74\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Bet on Anthony Joshua",
+          "value": "**0.3991 Units** @ 2.62\nBookie: Betfair",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  },
+  {
+    "queued_at": "2026-12-11T00:37:04.432537+00:00",
+    "profit": 0.04228571428571426,
+    "embed": {
+      "title": "\ud83e\udd4a Arbitrage: Elnur Samedov vs Liam Wilson",
+      "description": "**3.68% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Elnur Samedov",
+          "value": "**0.4571 Units** @ 2.28\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Bet on Liam Wilson",
+          "value": "**0.5429 Units** @ 1.92\nBookie: [LiveScore Bet](https://www.livescorebet.com/uk/sports/boxing/boxing/elnur-samedov-liam-wilson/SBTE_2_1029938134)",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  },
+  {
+    "queued_at": "2026-12-11T00:37:04.719272+00:00",
+    "profit": 0.03966244725738388,
+    "embed": {
+      "title": "\ud83e\udd4a Arbitrage: Chantelle Cameron vs Mikaela Mayer",
+      "description": "**2.40% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Chantelle Cameron",
+          "value": "**0.6751 Units** @ 1.54\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Bet on Mikaela Mayer",
+          "value": "**0.3249 Units** @ 3.2\nBookie: [LiveScore Bet](https://www.livescorebet.com/uk/sports/boxing/boxing/chantelle-cameron-mikaela-mayer/SBTE_2_1030056417)",
+          "inline": true
+        },
+        {
+          "name": "Risk Analysis",
+          "value": "[CAUTION] Rounding significantly reduces profit (Theoretical: 3.97%)",
+          "inline": false
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  }
+]
