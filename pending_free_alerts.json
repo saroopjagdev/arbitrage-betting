@@ -1,1 +1,60 @@
-[]
+[
+  {
+    "queued_at": "2026-12-16T17:45:45.131428+00:00",
+    "profit": 0.031147540983606614,
+    "embed": {
+      "title": "\ud83e\udd4a Arbitrage: Jake Paul vs C\u00e9dric Doumb\u00e9",
+      "description": "**2.00% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Jake Paul",
+          "value": "**0.6967 Units** @ 1.48\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Bet on C\u00e9dric Doumb\u00e9",
+          "value": "**0.3033 Units** @ 3.4\nBookie: [Paddy Power](https://www.paddypower.com/boxing/boxing-matches/jake-paul-v-cedric-doumbe-36272527)",
+          "inline": true
+        },
+        {
+          "name": "Risk Analysis",
+          "value": "[CAUTION] Rounding significantly reduces profit (Theoretical: 3.11%)",
+          "inline": false
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  },
+  {
+    "queued_at": "2026-12-16T17:45:45.568740+00:00",
+    "profit": 0.03966244725738388,
+    "embed": {
+      "title": "\ud83e\udd4a Arbitrage: Chantelle Cameron vs Mikaela Mayer",
+      "description": "**2.40% Guaranteed Profit** (after rounding)\n\n\u26a0\ufe0f *This alert was sent to subscribers 30 minutes ago.*\nSubscribe for real-time alerts \u2192 ko-fi.com/arbfactory",
+      "color": 3066993,
+      "fields": [
+        {
+          "name": "Bet on Chantelle Cameron",
+          "value": "**0.6751 Units** @ 1.54\nBookie: Betfair",
+          "inline": true
+        },
+        {
+          "name": "Bet on Mikaela Mayer",
+          "value": "**0.3249 Units** @ 3.2\nBookie: [LiveScore Bet](https://www.livescorebet.com/uk/sports/boxing/boxing/chantelle-cameron-mikaela-mayer/SBTE_2_1030056417)",
+          "inline": true
+        },
+        {
+          "name": "Risk Analysis",
+          "value": "[CAUTION] Rounding significantly reduces profit (Theoretical: 3.97%)",
+          "inline": false
+        }
+      ],
+      "footer": {
+        "text": "Arbitrage Betting Tracker | UK Regions"
+      }
+    }
+  }
+]
